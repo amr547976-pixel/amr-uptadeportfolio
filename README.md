@@ -2,6 +2,8 @@
 
 A modern, responsive personal portfolio website for **Amr Khaled Hesseny Mohamed** — Computer & Systems Engineering student at Zagazig University specializing in Full-Stack Web Development, Embedded Systems, and AI.
 
+**Live Demo:** [amr-uptadeportfolio.vercel.app](https://amr-uptadeportfolio.vercel.app)
+
 ## Features
 
 - **Dark & Light Theme:** Smooth toggle with system preference detection and `localStorage` persistence.
