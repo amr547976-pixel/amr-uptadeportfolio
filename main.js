@@ -42,23 +42,16 @@
     ],
 
     // Contact form delivery.
-    //  provider: 'formsubmit'  (default, no account needed)
-    //            'emailjs'     (needs a free EmailJS account)
-    //
-    //  FormSubmit setup:
-    //    1. Host the site on a real URL (FormSubmit's AJAX mode does not work from file://).
-    //    2. Send one test message. FormSubmit emails you an activation link. Click it once.
-    //    3. Done. Later messages arrive in your inbox.
     form: {
-      provider: 'formsubmit',
-      timeoutMs: 45000,
+      provider: 'emailjs',
+      timeoutMs: 20000,
       formsubmit: {
         endpoint: 'https://formsubmit.co/ajax/amr547976@gmail.com',
       },
       emailjs: {
-        serviceId: '',
-        templateId: '',
-        publicKey: '',
+        serviceId: 'service_3kyhnbm',
+        templateId: 'template_kej6d6a',
+        publicKey: 'Qe0kcRZ6lNlIe3ThC',
       },
     },
   };
