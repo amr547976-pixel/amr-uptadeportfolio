@@ -51,7 +51,7 @@
     //    3. Done. Later messages arrive in your inbox.
     form: {
       provider: 'formsubmit',
-      timeoutMs: 15000,
+      timeoutMs: 45000,
       formsubmit: {
         endpoint: 'https://formsubmit.co/ajax/amr547976@gmail.com',
       },
